@@ -1,0 +1,9 @@
+version: 2
+
+updates:
+  # The repository currently has no npm or Python dependency manifest.
+  # Add those ecosystems when their lockfiles/manifests are committed.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
